@@ -2,19 +2,21 @@
 
 Aplikasi web **Sistem Informasi Manajemen Kos (Kos Residen)** berbasis Laravel 13 untuk mengelola katalog kamar publik, pengajuan sewa online, pelacakan pengajuan, kontrak sewa, pembayaran sewa & tagihan listrik, komplain fasilitas, pengeluaran operasional, serta laporan keuangan laba-rugi.
 
-## Daftar Peran (Role)
-- **Calon Penghuni (Publik):** Melihat katalog kamar, filter harga/status, melihat detail kamar, mengajukan sewa online, dan melacak status pengajuan dengan kode referensi.
-- **Penghuni:** Login ke portal penghuni (wajib ganti password pertama kali), melihat info kamar & masa sewa, mengunggah bukti pembayaran sewa per siklus, membayar tagihan listrik, dan mengirim komplain fasilitas.
-- **Admin:** Mengelola kamar & galeri properti, menyetujui/menolak pengajuan sewa (otomatis membuat akun penghuni & sewa), memverifikasi pembayaran sewa & tagihan listrik, memproses checkout penghuni, menindaklanjuti komplain, dan mencatat pengeluaran kos.
-- **Pemilik:** Melihat dashboard ringkasan, rekap kamar & penghuni, laporan keuangan laba-rugi bulanan/tahunan, mengelola akun Admin, serta melakukan pemulihan password mandiri via email SMTP.
+**Tautan Situs:** https://kosanresident.kesug.com
 
-## Kebutuhan Sistem
-- **PHP** `>= 8.3`
-- **Composer**
-- **MySQL / MariaDB**
-- **Web Server** (Apache/Nginx atau `php artisan serve` untuk lokal)
+## Fitur Utama per Peran
+- **Pengunjung (Calon Penghuni):** Melihat katalog kamar, filter harga dan status ketersediaan, melihat detail kamar, mengajukan sewa online, dan melacak status pengajuan menggunakan kode referensi.
+- **Penghuni:** Login ke portal penghuni (wajib ganti password pertama kali), melihat informasi kamar dan masa sewa, mengunggah bukti pembayaran sewa per siklus, membayar tagihan listrik, serta mengirim komplain fasilitas.
+- **Admin:** Mengelola kamar dan galeri properti, menyetujui/menolak pengajuan sewa (otomatis membuat akun penghuni dan kontrak sewa), memverifikasi pembayaran sewa dan tagihan listrik, memproses checkout penghuni, menindaklanjuti komplain, dan mencatat pengeluaran kos.
+- **Pemilik:** Melihat dashboard ringkasan, rekap kamar dan penghuni, laporan keuangan laba-rugi bulanan/tahunan, mengelola akun Admin, serta melakukan pemulihan password mandiri via email SMTP.
 
-## Cara Menjalankan Proyek (Lokal)
+## Teknologi yang Digunakan
+- **Backend:** Laravel Framework (`^13.17`)
+- **Bahasa:** PHP (`>= 8.3`, diuji & dijalankan pada PHP `8.4` / `8.5`)
+- **Database:** MySQL / MariaDB
+- **Frontend:** Blade, Bootstrap 5, Bootstrap Icons, Vite
+
+## Cara Instalasi Lokal
 
 1. **Install dependency PHP**
    ```bash
@@ -44,7 +46,6 @@ Aplikasi web **Sistem Informasi Manajemen Kos (Kos Residen)** berbasis Laravel 1
    ```bash
    php artisan storage:link
    ```
-   > **Catatan:** Perintah `php artisan storage:link` ditujukan untuk lingkungan **lokal**. Pada shared hosting / server produksi tanpa dukungan symlink CLI, buat symlink manual melalui file manager/cPanel atau sesuaikan konfigurasi server sesuai panduan hosting Anda.
 
 7. **Jalankan server lokal**
    ```bash
@@ -52,10 +53,8 @@ Aplikasi web **Sistem Informasi Manajemen Kos (Kos Residen)** berbasis Laravel 1
    ```
    Buka aplikasi melalui browser di `http://localhost:8000`.
 
-## Akun Demo (Hasil Seeder)
+## Catatan Hosting
+Aplikasi ini di-hosting menggunakan **InfinityFree** (layanan gratis), sehingga respon awal dapat terasa sedikit lambat saat pertama kali dibuka.
 
-| Role | Email | Password | Sumber Seeder |
-| :--- | :--- | :--- | :--- |
-| **Admin** | `admin@koskos.com` | `admin` | `AdminSeeder` / `DummyDataSeeder` |
-| **Penghuni** | `budi@gmail.com` | `081234567890` | `DummyDataSeeder` |
-| **Pemilik** | Diatur lewat `PEMILIK_EMAIL` di `.env` | Diatur lewat `PEMILIK_PASSWORD` di `.env` (acak sementara bila kosong, wajib ganti saat login pertama) | `PemilikSeeder` |
+## Akun Demo
+Akun demo untuk setiap peran (admin, pemilik, penghuni) diberikan secara terpisah kepada penilai.
