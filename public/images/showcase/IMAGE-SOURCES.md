@@ -1,0 +1,13 @@
+# Manifest Sumber Foto Ilustrasi Showcase — Kos Residen
+
+Seluruh gambar di direktori `public/images/showcase/` adalah **foto stok ilustratif** dari Unsplash (bukan dokumentasi asli bangunan maupun unit kamar Kos Residen).
+
+| Nama File | Kategori | Fotografer | Sumber | URL Halaman Foto Asli | Lisensi | Tanggal Unduh | Keterangan |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `hero-property-illustration.webp` | Hero / Ilustrasi Properti | Ngoc Nguyen Phuong (`@natalienpngoc`) | Unsplash | https://unsplash.com/photos/modern-residential-building-surrounded-by-lush-greenery-and-trees-zVCHXZ_64CM | Unsplash License (Gratis penggunaan komersial) | 2026-12-02 | Ilustrasi properti — bukan dokumentasi asli bangunan Kos Residen |
+| `room-standard-illustration.webp` | Contoh Tipe Kamar Standar | Jessica Martins (`@jessicamartins08`) | Unsplash | https://unsplash.com/photos/a-simple-bedroom-with-a-single-bed-and-wooden-furniture-zq3NlBqPTGA | Unsplash License (Gratis penggunaan komersial) | 2026-12-02 | Foto ilustrasi — bukan dokumentasi unit Kos Residen |
+| `room-standard-ac-illustration.webp` | Contoh Tipe Kamar Standar AC | Shiv Eshwath Aadhi (`@aadhi_20`) | Unsplash | https://unsplash.com/photos/bedroom-with-armchair-and-wooden-desk-r-lku4dfn4k | Unsplash License (Gratis penggunaan komersial) | 2026-12-02 | Foto ilustrasi — bukan dokumentasi unit Kos Residen |
+| `room-vip-illustration.webp` | Contoh Tipe Kamar VIP | Marc Wieland | Unsplash | https://unsplash.com/photos/modern-bedroom-with-desk-bed-and-city-view-f_mWO1Spf4w | Unsplash License (Gratis penggunaan komersial) | 2026-12-02 | Foto ilustrasi — bukan dokumentasi unit Kos Residen |
+| `bathroom-illustration.webp` | Contoh Kamar Mandi | Aquilion Property (`@aquilionproperty`) | Unsplash | https://unsplash.com/photos/a-white-toilet-sitting-next-to-a-walk-in-shower-dZYYr4rO3DI | Unsplash License (Gratis penggunaan komersial) | 2026-12-02 | Foto ilustrasi — bukan dokumentasi unit Kos Residen |
+| `lobby-illustration.webp` | Contoh Koridor / Area Bersama | Kieran Halford (`@kieranhalford`) | Unsplash | https://unsplash.com/photos/outdoor-corridor-with-hexagonal-floor-tiles-GzTqzmKCr5s | Unsplash License (Gratis penggunaan komersial) | 2026-12-02 | Foto ilustrasi — bukan dokumentasi fasilitas Kos Residen |
+| `parking-illustration.webp` | Contoh Area Parkir Motor | Zero Vo (`@z3ro`) | Unsplash | https://unsplash.com/photos/three-parked-scooters-with-blank-license-plates-lAfqchWu1Wk | Unsplash License (Gratis penggunaan komersial) | 2026-12-02 | Foto ilustrasi — bukan dokumentasi fasilitas Kos Residen |
